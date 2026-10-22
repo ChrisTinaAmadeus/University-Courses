@@ -266,7 +266,7 @@ ICS/
 
 ## 联系方式
 
-📧 [wangsongchen@ruc.edu.cn](mailto:wangsongchen@ruc.edu.cn)
+📧 [wangsongchen616@gmail.com](mailto:wangsongchen616@gmail.com)
 
 欢迎邮件联系与交流。
 
